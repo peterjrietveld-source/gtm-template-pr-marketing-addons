@@ -1,0 +1,5 @@
+homepage: "https://prmarketing.nl/"
+documentation: "https://github.com/peterjrietveld-source/gtm-template-pr-marketing-addons#readme"
+versions:
+  - sha: 6e3d9c57e6fcb87893c9619ed3efa2d6e5b71faa
+    changeNotes: Initial release.
